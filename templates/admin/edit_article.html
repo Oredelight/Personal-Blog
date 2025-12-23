@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block title %}Edit Article{% endblock %}
+
+{% block content %}
+
+<h1>Update Article </h1>
+
+<form method="POST">
+    <p>
+        <input type="text" name="title" value="{{ article.title }}" required>
+    </p>
+
+    <p>
+        <input type="date" name="date" value="{{ article.date }}" required>
+    </p>
+
+    <p>
+        <textarea name="content" rows="10" required>{{ article.content }}</textarea>
+    </p>
+
+    <button type="submit">Update</button>
+</form>
+
+<p>
+    <a href="/admin">← Back to dashboard</a>
+</p>
+
+</form>
+
+{% endblock %}

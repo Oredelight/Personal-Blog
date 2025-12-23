@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block title %}{{ article.title }}{% endblock %}
+
+{% block content %}
+
+<div class="box">
+    <h1>{{ article.title}}</h1>
+    <p class="article-date">{{ article.date }}</p>
+
+    <p style="margin-top: 20px; line-height: 1.6">
+        {{ article.content}}
+    </p>
+
+    <p>
+        <a href="/">←Back to home</a>
+    </p>
+</div>
+    
+{% endblock %} 

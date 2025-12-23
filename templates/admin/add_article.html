@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block title %}Add Article{% endblock %}
+
+{% block content %}
+
+<h1>Add New Article</h1>
+
+<form method="POST">
+    <P>
+        <input type="text" name="title" placeholder="Article Title" required>
+    </P>
+
+    <p>
+        <input type="date" name="date" placeholder="Publishing Date" required>
+    </p>
+
+    <p>
+        <textarea name="content" placeholder="Content" rows="10" required></textarea>
+    </p>
+
+    <button type="submit">Publish</button>
+</form>
+
+<p>
+    <a href="/admin">← Back to dashboard</a>
+</p>
+
+{% endblock %}
